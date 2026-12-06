@@ -534,3 +534,19 @@ nav a:focus-visible {
   outline: 2px solid var(--white);
   outline-offset: 3px;
 }
+
+
+/* Elegant portfolio header */
+header {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 36px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--secondary-color);
+}
+
+header h1 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  margin: 0;
+}
