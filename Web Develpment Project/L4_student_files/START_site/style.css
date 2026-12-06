@@ -502,3 +502,20 @@ nav a[aria-current="page"] {
   color: var(--primary-color);
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
+
+
+/* Mobile navigation */
+@media (max-width: 480px) {
+  nav {
+    padding: 12px;
+  }
+
+  nav ul {
+    gap: 8px;
+  }
+
+  nav a {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+}
