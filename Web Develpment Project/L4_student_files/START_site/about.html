@@ -75,24 +75,24 @@
 <span id="name-error" class="error-message" aria-live="polite"></span>
 
 <label for="email">Your Email:</label>
-        <span id="email-error" class="error-message" aria-live="polite"></span>
 <input
   type="email"
   id="email"
   name="email"
   required
-  aria-describedby="form-instructions"
+  aria-describedby="form-instructions email-error"
 >
+<span id="email-error" class="error-message" aria-live="polite"></span>
 
 <label for="message">Your Message:</label>
-        <span id="message-error" class="error-message" aria-live="polite"></span>
 <textarea
   id="message"
   name="message"
   rows="5"
   required
-  aria-describedby="form-instructions"
+  aria-describedby="form-instructions message-error"
 ></textarea>
+<span id="message-error" class="error-message" aria-live="polite"></span>
 </fieldset>
 <button type="submit">Send Message</button>
 </form>
