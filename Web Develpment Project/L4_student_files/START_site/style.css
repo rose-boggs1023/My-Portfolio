@@ -328,3 +328,31 @@ main {
   padding-top: 20px;
   padding-bottom: 20px;
 }
+
+
+/* Final header and homepage spacing adjustments */
+
+header {
+  padding: 16px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+header p {
+  margin: 8px 0;
+}
+
+nav {
+  padding: 10px 16px;
+}
+
+main {
+  padding: 12px 24px;
+}
+
+.bento-grid {
+  margin: 8px auto 20px;
+}
