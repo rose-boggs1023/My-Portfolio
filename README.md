@@ -10,7 +10,7 @@
 - Added required-field and email format validation.
 - Added accessible error messages using `aria-live="polite"`.
 - Used `aria-invalid` to identify fields with errors.
-- Added keyboard focus indicators for navigation links and form fields.
+- Added keyboard focus indicators for navigation links, form fields, and project links.
 - Added descriptive alternative text to the profile image.
 
 ## Gestalt Design Principles
@@ -44,6 +44,17 @@
 - Added subtle hover animations to cards and navigation links.
 - Applied consistent styling across the portfolio pages.
 
+## Projects Page Improvements
+
+- Organized four web development projects into individual project cards.
+- Added descriptions explaining the purpose of each project.
+- Added View Project links to open each project.
+- Used CSS Grid to display two project cards per row on larger screens.
+- Added a single-column layout for mobile devices.
+- Styled project cards with rounded corners, emerald headings, and subtle shadows.
+- Added hover animations to project cards and links.
+- Added visible keyboard focus indicators to project links.
+
 ## Milestone 3: JavaScript Functionality
 
 ### DOM Manipulation
@@ -73,4 +84,5 @@
 - Used CSS Grid for the homepage Bento layout.
 - Added media queries to adjust the layout for smaller screens.
 - Adjusted navigation spacing and font sizes for mobile devices.
+- Made the Projects page responsive with two columns on larger screens and one column on mobile.
 - Tested the website using browser mobile-device emulation.
