@@ -85,7 +85,7 @@ messageInput.addEventListener("input", function () {
 const apiContent = document.querySelector("#api-content");
 
 if (apiContent) {
-  fetch("https://api.open-meteo.com/v1/forecast?latitude=41.8781&longitude=-87.6298&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FChicago")
+fetch("https://api.open-meteo.com/v1/forecast?latitude=38.6270&longitude=-90.1994&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FChicago")
     .then(response => {
       if (!response.ok) {
         throw new Error("Could not fetch weather.");
