@@ -550,3 +550,13 @@ header h1 {
   letter-spacing: 2px;
   margin: 0;
 }
+
+
+/* Header subtitle */
+header p {
+  color: var(--cream-color);
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
