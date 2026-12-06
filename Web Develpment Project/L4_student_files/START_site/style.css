@@ -356,3 +356,36 @@ main {
 .bento-grid {
   margin: 8px auto 20px;
 }
+
+/* About page styling */
+#more-content {
+  margin-top: 24px;
+  padding: 24px;
+  background-color: var(--cream-color);
+  border-radius: 16px;
+}
+
+#more-content h3 {
+  color: var(--primary-color);
+  margin-bottom: 12px;
+}
+
+#more-content ul {
+  padding-left: 24px;
+  line-height: 1.8;
+}
+
+#toggle-button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#toggle-button:hover {
+  background-color: #1d5946;
+}
