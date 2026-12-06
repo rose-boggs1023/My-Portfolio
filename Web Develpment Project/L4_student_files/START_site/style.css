@@ -52,30 +52,40 @@ header h1 {
   font-size: 36px;
 }
 
-/* Navigation */
+
+/* Navigation bar */
 nav {
   background-color: var(--primary-color);
-  padding: 16px;
+  padding: 16px 20px;
+  border-bottom: 3px solid var(--secondary-color);
 }
 
 nav ul {
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: 32px;
+  align-items: center;
+  gap: 16px;
   margin: 0;
   padding: 0;
+  flex-wrap: wrap;
 }
 
 nav a {
+  display: inline-block;
   text-decoration: none;
   color: var(--white);
   font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-nav a:hover {
-  color: var(--lavender-color);
-  text-decoration: underline;
+nav a:hover,
+nav a:focus-visible {
+  background-color: var(--lavender-color);
+  color: var(--primary-color);
+  outline: none;
 }
 
 /* Footer */
