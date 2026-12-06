@@ -1,38 +1,95 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home</title>
+  <title>Rosella Boggs | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header>
     <h1>Rosella Boggs</h1>
+    <p>Web Developer | Creative Thinker</p>
   </header>
-  <nav>
+
+  <nav aria-label="Main navigation">
     <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="about.html">About</a></li>
     </ul>
   </nav>
+
   <main>
-   <section class="content-section" id="welcome">
-      <h2>Welcome</h2>
-      <img src="images/Snapchat-322236450.jpg" alt="Rosella smiling">
-      <p>Hello and welcome to my webpage!</p>
-      <h3>What I'm Learning</h3>
-      <p>I am currently learning Web Development</p>
-    </section>
-     <section class="content-section">
-      <h2>Furture Projects</h2>
-      <h3>My First Web Page</h3>
+    <section class="bento-grid" aria-label="Portfolio overview">
+
+      <!-- Introduction Card -->
+      <article class="bento-card intro-card">
+        <h2>Hello, I'm Rosella!</h2>
+        <img
+          src="images/Snapchat-322236450.jpg"
+          alt="Rosella smiling"
+          class="profile-image"
+        >
+        <p>
+          Welcome to my little corner of the internet!
+          I'm learning web development and enjoying the
+          process of bringing creative ideas to life.
+        </p>
+      </article>
+
+      <!-- About Card -->
+      <article class="bento-card about-card">
+        <h2>A Little About Me</h2>
+        <p>
+          I'm building my skills, exploring new ideas,
+          and discovering my passion for creating websites.
+        </p>
+        <a href="about.html">Get to know me</a>
+      </article>
+
+      <!-- Projects Card -->
+      <article class="bento-card projects-card">
+        <h2>My Projects</h2>
+        <p>Take a look at what I've been creating and learning.</p>
+        <a href="projects.html">Explore my projects</a>
+      </article>
+
+      <!-- Skills Card -->
+      <article class="bento-card skills-card">
+        <h2>What I'm Learning</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive Web Design</li>
+        </ul>
+      </article>
+
+      <!-- Interests Card -->
+      <article class="bento-card interests-card">
+        <h2>Beyond the Screen</h2>
+        <p>
+          There's more to me than code!
+          This is where I'll share some of my
+          interests, hobbies, and inspiration.
+        </p>
+      </article>
+
+      <!-- Contact Card -->
+      <article class="bento-card contact-card">
+        <h2>Let's Connect</h2>
+        <p>I'd love to hear from you!</p>
+        <a href="about.html#contact">Get in touch</a>
+      </article>
+
     </section>
   </main>
+
   <footer>
     <p>&copy; 2026 Rosella Boggs</p>
   </footer>
+
 </body>
 </html>
