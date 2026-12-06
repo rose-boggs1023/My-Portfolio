@@ -1,15 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
 
 /* Color palette and spacing */
-:root {
-    --primary-color: #0b0b0b;
-    --secondary-color: #087a3e;
-    --background-color: #ffffff;
-    --text-color: #333333;
-    --white: #ffffff;
 
+:root {
+  /* Main colors */
+  --primary-color: #123D30;
+  --secondary-color: #B99B62;
+  --background-color: #F7F1E7;
+  --text-color: #2F342D;
+  --white: #FFFFFF;
+
+  /* Personal accent colors */
+  --rose-color: #D9A9B2;
+  --lavender-color: #B8A6D9;
+  --sage-color: #A5AD8A;
+  --cream-color: #F7F1E7;
+
+  /* Spacing */
   --spacing: 8px;
 }
+
 
 /* Basic page styling */
 * {
@@ -197,4 +207,115 @@ footer p {
 input[aria-invalid="true"],
 textarea[aria-invalid="true"] {
   border: 2px solid #b00020;
+}
+
+
+/* =========================
+   BENTO GRID HOMEPAGE
+========================= */
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+.bento-card {
+  padding: 28px;
+  border-radius: 20px;
+  background-color: var(--white);
+  border: 1px solid #e8e0d9;
+  box-shadow: 0 4px 15px rgba(18, 61, 48, 0.08);
+}
+
+.bento-card h2 {
+  color: var(--primary-color);
+  margin-top: 0;
+}
+
+.bento-card p {
+  line-height: 1.7;
+}
+
+.bento-card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Individual card colors */
+
+.intro-card {
+  background-color: var(--cream-color);
+  grid-column: span 2;
+}
+
+.about-card {
+  background-color: var(--rose-color);
+}
+
+.projects-card {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.projects-card h2,
+.projects-card a {
+  color: var(--white);
+}
+
+.skills-card {
+  background-color: var(--lavender-color);
+}
+
+.interests-card {
+  background-color: var(--sage-color);
+}
+
+.contact-card {
+  background-color: #eee5f5;
+}
+
+/* Profile image */
+
+.profile-image {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 20px 0;
+  border: 5px solid var(--white);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .intro-card {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-card {
+    grid-column: span 1;
+  }
+
+  .bento-card {
+    padding: 20px;
+  }
 }
