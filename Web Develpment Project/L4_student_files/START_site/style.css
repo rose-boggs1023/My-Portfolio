@@ -560,3 +560,20 @@ header p {
   margin-top: 12px;
   margin-bottom: 0;
 }
+
+
+/* Elegant portfolio footer */
+footer {
+  background-color: var(--primary-color);
+  color: var(--white);
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: 40px;
+  border-top: 3px solid var(--secondary-color);
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
