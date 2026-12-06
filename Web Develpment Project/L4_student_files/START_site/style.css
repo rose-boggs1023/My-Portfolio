@@ -494,3 +494,11 @@ main section {
 main section h2 {
   color: var(--primary-color);
 }
+
+
+/* Active navigation tab */
+nav a[aria-current="page"] {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
