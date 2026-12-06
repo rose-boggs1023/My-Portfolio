@@ -389,3 +389,14 @@ main {
 #toggle-button:hover {
   background-color: #1d5946;
 }
+
+/* About page profile image */
+main section img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--rose-color);
+  margin: 20px auto;
+  display: block;
+}
